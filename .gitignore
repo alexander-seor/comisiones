@@ -1,0 +1,27 @@
+# Entorno virtual
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Variables privadas y credenciales
+.env
+
+# Datos reales de la empresa
+data/entrada/*
+data/procesada/*
+
+# Informes y liquidaciones generadas
+outputs/*
+
+# Archivos temporales de pruebas y Excel
+.pytest_cache/
+~$*.xlsx
+
+# Archivos locales del editor y Windows
+.vscode/
+Thumbs.db
+
+# Metadatos de instalación
+*.egg-info/

@@ -1,0 +1,8 @@
+pandas
+openpyxl
+xlsxwriter
+streamlit
+reportlab
+PyYAML
+python-dotenv
+pytest
